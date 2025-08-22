@@ -1,0 +1,5 @@
+My expectation for this subject is to have a wonderful semester with a great professor. I am really excited to tackle the lessons because the subject itself sounds very interesting and engaging. I believe it will give me more opportunities to explore new ideas and learn important concepts that will help me grow academically.
+
+I am also hoping to gain more knowledge, experience, and skills as I go through this course. Since the topic is still new to me, I expect that it will challenge me to think critically and apply what I learn in practical ways. I think this subject mainly focuses on the integration of systems, and by the term itself, it means learning how to integrate systems correctly and effectively.
+
+Lastly, I hope to have a meaningful and enjoyable experience with our professor and my new classmates. I want this semester not only to be about gaining knowledge but also about creating happy and unforgettable memories with the whole class. I believe that with teamwork, enthusiasm, and dedication, this subject will truly be a memorable part of my journey.
